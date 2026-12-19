@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+tf_env/
+env/
+
+# Auto-downloaded YOLO weights (~23 MB; downloaded automatically on first run)
+yolo_weights/*.weights
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: uncomment below if you do NOT want to push duplicate original image folders
+# standing/
+# walking/

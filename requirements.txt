@@ -1,0 +1,18 @@
+# Core TensorFlow + MobileNetV2 training stack
+tensorflow==2.15.0
+numpy==1.26.4
+
+# Computer Vision & YOLO detection
+# Note: opencv-python 4.11.x stays compatible with numpy 1.26.4 (4.12+ requires numpy>=2)
+opencv-python==4.11.0.86
+ultralytics>=8.3.0
+pillow==10.3.0
+
+# Metrics & Plotting
+scikit-learn==1.4.2
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# For NVIDIA RTX 5060 (Blackwell sm_120) GPU acceleration with PyTorch/YOLO,
+# install stable CUDA 12.8 wheels separately using:
+#   python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
